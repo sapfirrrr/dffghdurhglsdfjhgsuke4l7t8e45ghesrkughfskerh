@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ArtSmileClinic — Услуги и цены</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Шрифты -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+<body>
+
+    <!-- ===== ШАПКА-НАВИГАТОР ===== -->
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">
+                <img src="logo.jpg" alt="ArtSmileClinic" class="logo__img" />
+                <span class="logo__text">ArtSmileClinic</span>
+            </div>
+            <nav class="nav">
+                <a href="#services" class="nav__link nav__link--active">Услуги и цены</a>
+                <a href="#promotions" class="nav__link">Акции</a>
+                <a href="#doctors" class="nav__link">Врачи</a>
+                <a href="#contacts" class="nav__link">Контакты</a>
+            </nav>
+            <a href="#appointment" class="btn btn--primary btn--small">Записаться</a>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== ГЕРОЙ С ПРИЗЫВОМ ===== -->
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <h1 class="hero__title">Услуги и цены <br />в ArtSmileClinic</h1>
+                <p class="hero__desc">
+                    Прозрачные цены, современные технологии и опытные врачи.
+                    Выберите услугу и запишитесь на приём в несколько кликов.
+                </p>
+                <div class="hero__actions">
+                    <a href="#services" class="btn btn--large">Смотреть все услуги</a>
+                    <a href="#appointment" class="btn btn--outline">Записаться онлайн</a>
+                </div>
+            </div>
+            <div class="hero__stats">
+                <div class="hero__stat">
+                    <span class="hero__stat-num">12+</span>
+                    <span class="hero__stat-label">лет опыта</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-num">5000+</span>
+                    <span class="hero__stat-label">пациентов</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-num">98%</span>
+                    <span class="hero__stat-label">довольных</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== УСЛУГИ И ЦЕНЫ (ТАБЛИЦА) ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="services__header">
+                <h2 class="section-title">Услуги и цены</h2>
+                <div class="services__filters">
+                    <button class="filter-btn filter-btn--active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="diagnostics">Диагностика</button>
+                    <button class="filter-btn" data-filter="treatment">Лечение</button>
+                    <button class="filter-btn" data-filter="implantation">Имплантация</button>
+                    <button class="filter-btn" data-filter="prosthetics">Протезирование</button>
+                    <button class="filter-btn" data-filter="children">Детям</button>
+                </div>
+            </div>
+
+            <div class="services__table-wrap">
+                <table class="services__table">
+                    <thead>
+                        <tr>
+                            <th>Услуга</th>
+                            <th>Цена</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody id="servicesList">
+                        <!-- Данные будут подставлены из JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== АКЦИИ ===== -->
+    <section class="promotions" id="promotions">
+        <div class="container">
+            <h2 class="section-title">Акции и специальные предложения</h2>
+            <div class="promotions__grid">
+                <div class="promo-card">
+                    <span class="promo-card__badge">-30%</span>
+                    <h3>Комплексная гигиена</h3>
+                    <p>Профессиональная чистка + AirFlow + полировка. Скидка при записи на этой неделе.</p>
+                    <a href="#appointment" class="btn btn--primary btn--small">Записаться</a>
+                </div>
+                <div class="promo-card">
+                    <span class="promo-card__badge">-20%</span>
+                    <h3>Имплантация «под ключ»</h3>
+                    <p>Установка импланта + коронка. Всё включено. Предложение ограничено.</p>
+                    <a href="#appointment" class="btn btn--primary btn--small">Записаться</a>
+                </div>
+                <div class="promo-card">
+                    <span class="promo-card__badge">Бесплатно</span>
+                    <h3>Консультация для детей</h3>
+                    <p>Первичный осмотр детского стоматолога + план лечения. Акция действует для новых пациентов.</p>
+                    <a href="#appointment" class="btn btn--primary btn--small">Записаться</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ВРАЧИ ===== -->
+    <section class="doctors" id="doctors">
+        <div class="container">
+            <h2 class="section-title">Наши врачи</h2>
+            <div class="doctors__grid">
+                <div class="doctor-card">
+                    <div class="doctor-card__photo"><i class="fas fa-user-md"></i></div>
+                    <h3>Алексей Смирнов</h3>
+                    <p>Главный врач, имплантолог</p>
+                    <span class="doctor-card__exp">Стаж 15 лет</span>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-card__photo"><i class="fas fa-user-md"></i></div>
+                    <h3>Екатерина Волкова</h3>
+                    <p>Стоматолог-терапевт</p>
+                    <span class="doctor-card__exp">Стаж 10 лет</span>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-card__photo"><i class="fas fa-user-md"></i></div>
+                    <h3>Дмитрий Ковалев</h3>
+                    <p>Ортопед, гнатолог</p>
+                    <span class="doctor-card__exp">Стаж 12 лет</span>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-card__photo"><i class="fas fa-user-md"></i></div>
+                    <h3>Мария Петрова</h3>
+                    <p>Детский стоматолог</p>
+                    <span class="doctor-card__exp">Стаж 7 лет</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== КОНТАКТЫ ===== -->
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contacts__inner">
+                <div class="contacts__info">
+                    <p><i class="fas fa-map-pin"></i> г. Москва, ул. Новокосинская, д. 25</p>
+                    <p><i class="fas fa-phone-alt"></i> +7 (495) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@artsmileclinic.ru</p>
+                    <p><i class="fas fa-clock"></i> Пн–Пт: 9:00–21:00, Сб: 10:00–18:00</p>
+                </div>
+                <div class="contacts__map">
+                    <div class="map-placeholder">Схема проезда</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ФОРМА ЗАПИСИ (МОДАЛЬНОЕ ОКНО) ===== -->
+    <div class="modal" id="appointmentModal">
+        <div class="modal__overlay" id="modalOverlay"></div>
+        <div class="modal__body">
+            <button class="modal__close" id="modalClose"><i class="fas fa-times"></i></button>
+            <h2 class="modal__title">Записаться на приём</h2>
+            <form class="appointment__form" id="appointmentForm">
+                <div class="form__group">
+                    <label for="modalName">Имя *</label>
+                    <input type="text" id="modalName" placeholder="Как вас зовут?" required />
+                </div>
+                <div class="form__group">
+                    <label for="modalPhone">Телефон *</label>
+                    <input type="tel" id="modalPhone" placeholder="+7 (___) ___-__-__" required />
+                </div>
+                <div class="form__group form__group--full">
+                    <label for="modalService">Услуга</label>
+                    <select id="modalService">
+                        <option value="">Выберите...</option>
+                        <option value="diagnostics">Диагностика</option>
+                        <option value="treatment">Лечение</option>
+                        <option value="implantation">Имплантация</option>
+                        <option value="prosthetics">Протезирование</option>
+                        <option value="children">Детская стоматология</option>
+                    </select>
+                </div>
+                <div class="form__group form__group--full">
+                    <label for="modalMessage">Комментарий</label>
+                    <textarea id="modalMessage" rows="3" placeholder="Ваши пожелания..."></textarea>
+                </div>
+                <button type="submit" class="btn btn--large btn--full">Отправить заявку</button>
+                <p class="form__privacy">
+                    Нажимая кнопку, вы соглашаетесь с
+                    <a href="#" target="_blank">политикой обработки данных</a>
+                </p>
+            </form>
+            <div id="formSuccess" class="form__success hidden">
+                <i class="fas fa-check-circle"></i>
+                <p>Спасибо! Мы свяжемся с вами в ближайшее время.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== ПЛАВАЮЩАЯ ПАНЕЛЬ ЗАПИСИ ===== -->
+    <div class="floating-panel">
+        <a href="tel:+74951234567" class="floating-panel__phone">
+            <i class="fas fa-phone-alt"></i>
+            <span>+7 (495) 123-45-67</span>
+        </a>
+        <button class="floating-panel__btn" id="floatingBtn">
+            <i class="fas fa-calendar-check"></i> Записаться
+        </button>
+    </div>
+
+    <!-- ===== ФУТЕР ===== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>&copy; 2026 ArtSmileClinic — Стоматология в Новокосино</p>
+            <a href="#" class="footer__policy">Политика конфиденциальности</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
